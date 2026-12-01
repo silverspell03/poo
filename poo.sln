@@ -6,6 +6,8 @@ Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "heritage", "heritage\herita
 EndProject
 Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "ecole", "ecole\ecole.csproj", "{C32E46A9-5B8A-4C7C-96AD-DB0840885262}"
 EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "boutique", "boutique\boutique.csproj", "{77D6BEC2-FFD9-448D-93C7-768398F7B75F}"
+EndProject
 Global
 	GlobalSection(SolutionConfigurationPlatforms) = preSolution
 		Debug|Any CPU = Debug|Any CPU
@@ -24,5 +26,9 @@ Global
 		{C32E46A9-5B8A-4C7C-96AD-DB0840885262}.Debug|Any CPU.Build.0 = Debug|Any CPU
 		{C32E46A9-5B8A-4C7C-96AD-DB0840885262}.Release|Any CPU.ActiveCfg = Release|Any CPU
 		{C32E46A9-5B8A-4C7C-96AD-DB0840885262}.Release|Any CPU.Build.0 = Release|Any CPU
+		{77D6BEC2-FFD9-448D-93C7-768398F7B75F}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{77D6BEC2-FFD9-448D-93C7-768398F7B75F}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{77D6BEC2-FFD9-448D-93C7-768398F7B75F}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{77D6BEC2-FFD9-448D-93C7-768398F7B75F}.Release|Any CPU.Build.0 = Release|Any CPU
 	EndGlobalSection
 EndGlobal
