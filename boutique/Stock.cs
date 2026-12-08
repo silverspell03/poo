@@ -4,8 +4,10 @@ namespace boutique;
 
 public class Stock(List<Produit> produits)
 {
-    public decimal ValeurTotale() => produits.Sum(p => p.Prix);
+    public string[] ArrayListeProduits => produits.Select(p => p.ToString()).ToArray();
 
+    public decimal ValeurTotale() => produits.Sum(p => p.Prix);
+    
     public string ListeProduits()
     {
         StringBuilder sb = new StringBuilder();
@@ -66,25 +68,30 @@ public class Stock(List<Produit> produits)
 
     public void SupprimerProduit()
     {
-        var listeProduits = produits.Select(p => p.ToString()).ToArray();
-        int choix = Menu.Choisir("Quelle produit supprimer ?", listeProduits);
+        int choix = Menu.Choisir("Quelle produit supprimer ?", ArrayListeProduits);
         produits.RemoveAt(choix);
     }
 
     public void ModifierPrixProduit()
     {
-        var listeProduits = produits.Select(p => p.ToString()).ToArray();
-        int choix = Menu.Choisir("Modifier le prix de quelle produit ?", listeProduits);
+        int choix = Menu.Choisir("Modifier le prix de quelle produit ?", ArrayListeProduits);
         produits[choix].Prix = LireDecimal("Prix : ");
     }
 
     public void ModifierQttProduit()
     {
-        var listeProduits = produits.Select(p => p.ToString()).ToArray();
-        int choix = Menu.Choisir("Modifier le quantité de quelle produit ?", listeProduits);
+        int choix = Menu.Choisir("Modifier le quantité de quelle produit ?", ArrayListeProduits);
         if (produits[choix] is not ProduitElectronique)
         {
             Console.WriteLine("");
         }
+    }
+
+    public void AfficherProduit()
+    {
+        int choix = Menu.Choisir("Afficher le produit ?", ArrayListeProduits);
+        var produit = produits[choix];
+        Console.WriteLine("Produit:");
+        Console.WriteLine($"{produit.Nom} {produit.Prix}");
     }
 }
